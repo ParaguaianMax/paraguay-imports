@@ -1,5 +1,7 @@
 # Electromovilidad Paraguay
 
+> **Repositorio archivado.** Este proyecto continúa en [paraguay-ev-market](https://github.com/ParaguaianMax/paraguay-ev-market) — sitio: https://paraguaianmax.github.io/paraguay-ev-market/
+
 Datos de importación y emplacamiento de vehículos eléctricos e híbridos en Paraguay.
 
 ## Fuentes
